@@ -16,7 +16,7 @@
 <body>
 <main>
   <h1>Privacy policy</h1>
-  <p>Updated 9 December 2026 (first published 9 December 2026). <a href="index.html">Gottfried home page</a></p>
+  <p>Updated 10 December 2026 (first published 9 December 2026). <a href="index.html">Gottfried home page</a></p>
 
   <h2>Who uses Gottfried</h2>
   <p>Gottfried is a personal dashboard and assistant used by one person, its developer, on their own
@@ -29,12 +29,15 @@
     <li><strong>Google Calendar events</strong> (calendar.events): to add an event when the owner approves one that the
     assistant has proposed, and to delete that same event again if the owner undoes it. Gottfried does not change or
     delete any other event.</li>
-    <li><strong>Google Tasks, read only</strong> (tasks.readonly): to list to-dos and their due dates.</li>
+    <li><strong>Google Tasks</strong> (tasks): to list to-dos, their subtasks and due dates, and to mark a task completed
+    when the owner marks it done in Gottfried (or to reopen it if the owner undoes that). Gottfried does not create or
+    delete tasks in Google Tasks.</li>
     <li><strong>Gmail</strong> (gmail.modify): to read inbox threads from the last two weeks that may be awaiting a reply;
     to apply a label naming the owner's project to those threads; to save their attachments to the matching project
-    folder in the owner's own OneDrive; and to create a reply draft in Gmail's Drafts folder when the owner asks for one.
-    Gottfried never sends, deletes or trashes mail, and each label, saved attachment and draft can be undone from its
-    History page.</li>
+    folder in the owner's own OneDrive; to create a reply draft in Gmail's Drafts folder when the owner asks for one;
+    to archive a thread (remove it from the inbox) when the owner clicks Archive or has replied to it; and to search and
+    read the owner's mail when the owner asks Gottfried's assistant to. Gottfried never sends, deletes or trashes mail,
+    and each label, saved attachment, draft and archive can be undone from its History page.</li>
   </ul>
 
   <h2>Where the information is kept</h2>
@@ -51,11 +54,15 @@
   <ul>
     <li>rating how urgent each new email, event, task or message is, and assigning it to one of the owner's projects
     (titles, senders, mailing-list names and short previews);</li>
+    <li>reading each email thread and chat awaiting the owner, to decide whether it needs the owner's action and, if so,
+    to summarise its key points and list the action items it creates (the thread or chat);</li>
     <li>drafting a reply when the owner asks for one (the conversation and related project files);</li>
-    <li>working on a task when the owner sends it to Claude, and building a project timeline when the owner asks for
-    one (project files, meeting notes and related items);</li>
-    <li>answering the owner's requests to Gottfried's assistant, which may propose an email draft, a calendar event or a
-    document that takes effect only when the owner approves it.</li>
+    <li>working on a task when the owner sends it to Claude, writing meeting minutes when the owner asks for them, and
+    building a project timeline when the owner asks for one (project files, meeting transcripts and related items);</li>
+    <li>carrying out the owner's requests to Gottfried's assistant, which can search and read the owner's mail and
+    project files, search the web, and set up projects, timelines and to-dos in Gottfried; any email draft or calendar
+    event it suggests takes effect only when the owner approves it. Web searches made for the owner's requests are
+    handled by Anthropic's web search tool.</li>
   </ul>
   <p>Google user data is not used to develop, improve or train generalised AI or machine-learning models, and it is
   sent only to an Anthropic account whose option to use conversations for model training is turned off. Claude's
