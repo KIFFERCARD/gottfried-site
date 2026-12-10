@@ -44,8 +44,10 @@
   <p>Information read from Google is kept on the owner's computer: the sign-in token in the owner's user profile, and
   a cache of events, tasks and mail summaries (with a log of Gottfried's own actions) in a local database. Saved
   attachments go to the owner's own OneDrive folders. The dashboard listens only on a local address (127.0.0.1), so
-  other computers cannot open it. The developer operates no server that receives this information, and it is not
-  sold, shared for advertising, or used for analytics.</p>
+  other computers cannot open it. When the owner turns on access from ChatGPT (below), a Cloudflare tunnel makes only
+  Gottfried's tool endpoint reachable from the internet, never the dashboard itself, and it answers only a ChatGPT
+  account that the owner has approved at their own computer. The developer operates no server that receives this
+  information, and it is not sold, shared for advertising, or used for analytics.</p>
 
   <h2>Use of an AI model</h2>
   <p>To sort and prioritise the owner's work, Gottfried sends limited excerpts of this information to Claude, an AI
@@ -64,10 +66,19 @@
     event it suggests takes effect only when the owner approves it. Web searches made for the owner's requests are
     handled by Anthropic's web search tool.</li>
   </ul>
-  <p>Google user data is not used to develop, improve or train generalised AI or machine-learning models, and it is
-  sent only to an Anthropic account whose option to use conversations for model training is turned off. Claude's
-  answers are kept in the local database; Gottfried's log of these requests records their purpose, cost and size,
-  not their content.</p>
+  <h2>Use from ChatGPT</h2>
+  <p>The owner can also reach Gottfried from their own ChatGPT account, an AI service provided by OpenAI, so that they
+  can use it from their phone. When the owner asks ChatGPT, it can, through Gottfried's tools, read what is waiting on
+  the owner, search and read the owner's mail, open project files and timelines, and set up projects, timelines and
+  to-dos in Gottfried; with the owner's confirmation in ChatGPT, it can also mark items done, save Gmail drafts and add
+  calendar events. Gottfried never sends email for ChatGPT. Only a ChatGPT account the owner has approved at their own
+  computer can connect, and the owner can disconnect it at any time from Gottfried.</p>
+
+  <p>Google user data is not used to develop, improve or train generalised AI or machine-learning models. It is sent
+  only to the owner's own Anthropic account and, when the owner uses Gottfried from ChatGPT, to the owner's own
+  ChatGPT account, and on both the option to use conversations for model training is turned off. Claude's answers are
+  kept in the local database; Gottfried's log of these requests records their purpose, cost and size, not their
+  content.</p>
 
   <h2>Google API Services User Data Policy</h2>
   <p>Gottfried's use and transfer of information received from Google APIs adheres to the
