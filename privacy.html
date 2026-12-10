@@ -34,15 +34,21 @@
     delete tasks in Google Tasks.</li>
     <li><strong>Gmail</strong> (gmail.modify): to read inbox threads from the last two weeks that may be awaiting a reply;
     to apply a label naming the owner's project to those threads; to save their attachments to the matching project
-    folder in the owner's own OneDrive; to create a reply draft in Gmail's Drafts folder when the owner asks for one;
-    to archive a thread (remove it from the inbox) when the owner clicks Archive or has replied to it; and to search and
-    read the owner's mail when the owner asks Gottfried's assistant to. Gottfried never sends, deletes or trashes mail,
-    and each label, saved attachment, draft and archive can be undone from its History page.</li>
+    folder in the owner's own OneDrive; to create a reply draft, or a new email to people on one of the owner's
+    projects, in Gmail's Drafts folder when the owner asks for one; to send a reply or a new email only when the owner
+    clicks Send on a message they have written or approved in Gottfried, after which a replied-to thread is archived;
+    to read the owner's own sending addresses and signatures, so that drafts and sent mail come from the right address;
+    to archive a thread (remove it from the inbox) when the owner clicks Archive or has replied to it; to read the
+    senders, recipients and subjects of a project's mail when the owner asks Gottfried to suggest the project's team;
+    and to search and read the owner's mail when the owner asks Gottfried's assistant to. Gottfried never sends mail on
+    its own, for its assistant or for ChatGPT, and never deletes or trashes mail. Each label, saved attachment, draft and
+    archive can be undone from its History page; a sent email cannot be called back.</li>
   </ul>
 
   <h2>Where the information is kept</h2>
   <p>Information read from Google is kept on the owner's computer: the sign-in token in the owner's user profile, and
-  a cache of events, tasks and mail summaries (with a log of Gottfried's own actions) in a local database. Saved
+  a cache of events, tasks and mail summaries (with a log of Gottfried's own actions) in a local database, and the
+  people the owner lists on each project's team in a settings file in the owner's user profile. Saved
   attachments go to the owner's own OneDrive folders. The dashboard listens only on a local address (127.0.0.1), so
   other computers cannot open it. When the owner turns on access from ChatGPT (below), a Cloudflare tunnel makes only
   Gottfried's tool endpoint reachable from the internet, never the dashboard itself, and it answers only a ChatGPT
@@ -57,8 +63,11 @@
     <li>rating how urgent each new email, event, task or message is, and assigning it to one of the owner's projects
     (titles, senders, mailing-list names and short previews);</li>
     <li>reading each email thread and chat awaiting the owner, to decide whether it needs the owner's action and, if so,
-    to summarise its key points and list the action items it creates (the thread or chat);</li>
-    <li>drafting a reply when the owner asks for one (the conversation and related project files);</li>
+    to summarise its key points (the thread or chat);</li>
+    <li>drafting a reply, or a new email to people on one of the owner's projects, when the owner asks for one (the
+    conversation or the owner's instructions, and related project files);</li>
+    <li>suggesting the people on a project's team when the owner asks (the names, addresses and subjects in that
+    project's mail, and the attendees named in its meeting minutes);</li>
     <li>working on a task when the owner sends it to Claude, writing meeting minutes when the owner asks for them, and
     building a project timeline when the owner asks for one (project files, meeting transcripts and related items);</li>
     <li>carrying out the owner's requests to Gottfried's assistant, which can search and read the owner's mail and
