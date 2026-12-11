@@ -25,7 +25,9 @@
   <h2>What it accesses, and why</h2>
   <p>With the owner's consent, Gottfried requests four Google permissions:</p>
   <ul>
-    <li><strong>Google Calendar, read only</strong> (calendar.readonly): to show the day's schedule and upcoming events.</li>
+    <li><strong>Google Calendar, read only</strong> (calendar.readonly): to show the day's schedule and upcoming events,
+    and to show an event's details (its description, the people invited and the files attached to it) when the owner
+    opens it in Gottfried.</li>
     <li><strong>Google Calendar events</strong> (calendar.events): to add an event when the owner approves one that the
     assistant has proposed, and to delete that same event again if the owner undoes it. Gottfried does not change or
     delete any other event.</li>
@@ -43,7 +45,11 @@
     the owner asks Gottfried to suggest or fill in the project's team; to read a project's mail (threads labelled with
     or sorted into the project, and threads from the last year that name it) to describe the project and its current
     status, when the owner asks and then about once a week, or after new meeting minutes, while the project is active;
-    and to search and read the owner's mail when the owner asks Gottfried's assistant to. Gottfried never sends mail on
+    to find email about a meeting from the 30 days before it (threads that share its title, or carry attachments from
+    the people invited) when the owner opens the meeting, and to open one of their attachments when the owner clicks
+    it; to read the dates, senders, recipients and subjects of the owner's mail with each person on the owner's People
+    pages, to show when the owner was last in touch with them (this stays on the owner's computer and is not sent to
+    Claude); and to search and read the owner's mail when the owner asks Gottfried's assistant to. Gottfried never sends mail on
     its own, for its assistant or for ChatGPT, and never deletes or trashes mail. Each label, saved attachment, draft and
     archive can be undone from its History page; a sent email cannot be called back.</li>
   </ul>
@@ -77,6 +83,9 @@
     when the owner asks, and keeping that description current about once a week, or after new meeting minutes, while
     the project is active (the project's mail from the last year, its meeting minutes and notes, and related project
     files);</li>
+    <li>preparing a briefing for a meeting when the owner opens it (the event's description and the people invited,
+    email about the meeting from the 30 days before, and the project's summary, timeline, recent notes and earlier
+    meeting minutes);</li>
     <li>working on a task when the owner sends it to Claude, writing meeting minutes when the owner asks for them, and
     building a project timeline when the owner asks for one (project files, meeting transcripts and related items);</li>
     <li>carrying out the owner's requests to Gottfried's assistant, which can search and read the owner's mail and
