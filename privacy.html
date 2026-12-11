@@ -28,7 +28,10 @@
     <li><strong>Google Calendar, read only</strong> (calendar.readonly): to show the day's schedule, upcoming events and
     the invitations awaiting the owner's reply over the next two months, and to show an event's details (its
     description, the people invited, their replies and the files attached to it) when the owner opens it in
-    Gottfried.</li>
+    Gottfried; and, for each person on the owner's Social Life page (the friends and family the owner has chosen to
+    keep up with), to search the owner's calendar over the past two years and the next six months for events to which
+    that person is invited or whose title or description names them, to show when the owner last met them and will
+    next meet them (this stays on the owner's computer and is not sent to Claude).</li>
     <li><strong>Google Calendar events</strong> (calendar.events): to add an event when the owner approves one that the
     assistant has proposed, and to delete that same event again if the owner undoes it; and to answer an invitation
     (Accept, Maybe or Decline), for one event or for every event in a recurring series, when the owner clicks one of
@@ -62,7 +65,8 @@
 
   <h2>Where the information is kept</h2>
   <p>Information read from Google is kept on the owner's computer: the sign-in token in the owner's user profile, and
-  a cache of events, tasks, mail summaries, and project descriptions and status notes (with a log of Gottfried's own
+  a cache of events (among them the events shared with each person on the owner's Social Life page), tasks, mail
+  summaries, and project descriptions and status notes (with a log of Gottfried's own
   actions) in a local database, and the people on each project's team in a settings file in the owner's user
   profile. Saved
   attachments go to the owner's own OneDrive folders. The dashboard listens only on a local address (127.0.0.1), so
