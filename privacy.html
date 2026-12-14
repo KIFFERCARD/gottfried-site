@@ -16,7 +16,7 @@
 <body>
 <main>
   <h1>Privacy policy</h1>
-  <p>Updated 11 December 2026 (first published 9 December 2026). <a href="index.html">Gottfried home page</a></p>
+  <p>Updated 14 December 2026 (first published 9 December 2026). <a href="index.html">Gottfried home page</a></p>
 
   <h2>Who uses Gottfried</h2>
   <p>Gottfried is a personal dashboard and assistant used by one person, its developer, on their own
@@ -49,7 +49,12 @@
     projects, in Gmail's Drafts folder when the owner asks for one; to send a reply or a new email only when the owner
     clicks Send on a message they have written or approved in Gottfried, after which a replied-to thread is archived;
     to read the owner's own sending addresses and signatures, so that drafts and sent mail come from the right address;
-    to archive a thread (remove it from the inbox) when the owner clicks Archive or has replied to it; to read the
+    to archive a thread (remove it from the inbox) when the owner clicks Archive or has replied to it; to snooze a
+    thread when the owner clicks Snooze, by taking it out of the inbox under a label named Gottfried/Snoozed and
+    returning it to the inbox when the snooze ends or someone writes in it; to read the owner's existing drafts in the
+    threads shown in Gottfried, so that the owner can open, change, send or delete a draft there (a draft is changed
+    only when the owner clicks Save, and deleted only when the owner clicks Delete draft or once Gottfried has sent it
+    on the owner's click); to read the
     senders, recipients and subjects of a project's mail, including the owner's sent mail that names the project, when
     the owner asks Gottfried to suggest or fill in the project's team; to read a project's mail (threads labelled with
     or sorted into the project, and threads from the last year that name it) to describe the project and its current
@@ -59,15 +64,17 @@
     it; to read the dates, senders, recipients and subjects of the owner's mail with each person on the owner's People
     pages, to show when the owner was last in touch with them (this stays on the owner's computer and is not sent to
     Claude); and to search and read the owner's mail when the owner asks Gottfried's assistant to. Gottfried never sends mail on
-    its own, for its assistant or for ChatGPT, and never deletes or trashes mail. Each label, saved attachment, draft and
-    archive can be undone from its History page; a sent email cannot be called back.</li>
+    its own, for its assistant or for ChatGPT, and never deletes or trashes mail other than a draft deleted or sent on
+    the owner's click. Each label, saved attachment, draft (made, changed or deleted), snooze and archive can be undone
+    from its History page; a sent email cannot be called back.</li>
   </ul>
 
   <h2>Where the information is kept</h2>
   <p>Information read from Google is kept on the owner's computer: the sign-in token in the owner's user profile, and
   a cache of events (among them the events shared with each person on the owner's Social Life page), tasks, mail
   summaries, and project descriptions and status notes (with a log of Gottfried's own
-  actions) in a local database, and the people on each project's team in a settings file in the owner's user
+  actions, including a copy of each draft the owner changes or deletes, kept so that Undo can restore it) in a local
+  database, the time each snoozed thread returns to the inbox in a file in the same local folder, and the people on each project's team in a settings file in the owner's user
   profile. Saved
   attachments go to the owner's own OneDrive folders. The dashboard listens only on a local address (127.0.0.1), so
   other computers cannot open it. When the owner turns on access from ChatGPT (below), a Cloudflare tunnel makes only
