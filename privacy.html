@@ -25,8 +25,9 @@
   <h2>What it accesses, and why</h2>
   <p>With the owner's consent, Gottfried requests four Google permissions:</p>
   <ul>
-    <li><strong>Google Calendar, read only</strong> (calendar.readonly): to show the day's schedule, upcoming events and
-    the invitations awaiting the owner's reply over the next two months, and to show an event's details (its
+    <li><strong>Google Calendar, read only</strong> (calendar.readonly): to show the day's schedule, or that of any other day
+    the owner moves to in Gottfried's calendar (up to three years back and two years ahead), upcoming events and the
+    invitations awaiting the owner's reply over the next two months, and to show an event's details (its
     description, the people invited, their replies and the files attached to it) when the owner opens it in
     Gottfried; and, for each person on the owner's Social Life page (the friends and family the owner has chosen to
     keep up with), to search the owner's calendar over the past two years and the next six months for events to which
@@ -40,16 +41,21 @@
     (Accept, Maybe or Decline), for one event or for every event in a recurring series, when the owner clicks one of
     those buttons in Gottfried. A reply changes only the owner's own response on that event, and Google tells the
     organizer of it, as it does when the owner replies in Google Calendar. Undoing a reply from Gottfried's History
-    page sets the owner's earlier response back, and Google tells the organizer of that change as well. Gottfried never
-    answers an invitation on its own, for its assistant or for ChatGPT, and makes no other change to the owner's
-    events.</li>
+    page sets the owner's earlier response back, and Google tells the organizer of that change as well. When the owner
+    adds, moves, lengthens, shortens, changes or deletes an event in Gottfried's calendar, by clicking or dragging,
+    Gottfried makes that change in Google Calendar. It changes or deletes only events the owner organized, or whose
+    organizer lets guests change them, and only one event of a recurring series at a time; the guests on such an event
+    are emailed about the change only when the owner chooses that, as Google Calendar offers. Undoing the change from
+    Gottfried's History page puts the event back as it was, and undoing a deletion restores the event. Gottfried never
+    answers an invitation or changes an event on its own, for its assistant or for ChatGPT, and makes no other change
+    to the owner's events.</li>
     <li><strong>Google Tasks</strong> (tasks): to list to-dos, their subtasks and due dates, and to mark a task completed
     when the owner marks it done in Gottfried (or to reopen it if the owner undoes that). Gottfried does not create or
     delete tasks in Google Tasks.</li>
     <li><strong>Gmail</strong> (gmail.modify): to read inbox threads from the last two weeks that may be awaiting a reply;
     to apply a label naming the owner's project to those threads; to save their attachments to the matching project
-    folder in the owner's own OneDrive; to create a reply draft, or a new email to people on one of the owner's
-    projects, in Gmail's Drafts folder when the owner asks for one; to send a reply or a new email only when the owner
+    folder in the owner's own OneDrive; to create a reply draft, or a new email to people the owner chooses, in
+    Gmail's Drafts folder when the owner asks for one; to send a reply or a new email only when the owner
     clicks Send on a message they have written or approved in Gottfried, after which a replied-to thread is archived;
     to read the owner's own sending addresses and signatures, so that drafts and sent mail come from the right address;
     to archive a thread (remove it from the inbox) when the owner clicks Archive or has replied to it; to snooze a
