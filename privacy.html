@@ -121,8 +121,8 @@
     <li>working on a task when the owner sends it to Claude, writing meeting minutes when the owner asks for them, and
     building a project timeline when the owner asks for one (project files, meeting transcripts and related items);</li>
     <li>carrying out the owner's requests to Gottfried's assistant, which can search and read the owner's mail and
-    project files, search the owner's calendar (the title, time, place and guests of each event found, and the start of
-    its description), search the web, and set up projects, timelines and to-dos in Gottfried; any email draft or calendar
+    project files, search the owner's calendar or find the open times in it when the owner asks it to schedule
+    something (the title, time, place and guests of each event found, and the start of its description), search the web, and set up projects, timelines and to-dos in Gottfried; any email draft or calendar
     event it suggests takes effect only when the owner approves it. Web searches made for the owner's requests are
     handled by Anthropic's web search tool.</li>
   </ul>
@@ -134,9 +134,20 @@
   calendar events. Gottfried never sends email or answers invitations for ChatGPT. Only a ChatGPT account the owner has approved at their own
   computer can connect, and the owner can disconnect it at any time from Gottfried.</p>
 
+  <h2>Reading aloud</h2>
+  <p>Gottfried's walk-through goes through what is waiting on the owner one item at a time. When the owner turns on
+  its Voice switch and chooses Speechify in Gottfried's voice settings, Gottfried speaks its questions and replies in
+  the voice the owner chose, using Speechify, a text-to-speech service. The text to be spoken (a sentence or two about each
+  item, such as who wrote, the subject and a short summary, and Gottfried's replies to the owner) is sent to Speechify
+  under the owner's own API key, only to produce the audio, which comes back to the owner's computer and is not kept.
+  Speechify is given no access to the owner's Google account. Until the owner turns this on, the walk-through speaks
+  with a voice built into Windows, on the owner's computer.</p>
+
   <p>Google user data is not used to develop, improve or train generalised AI or machine-learning models. It is sent
-  only to the owner's own Anthropic account and, when the owner uses Gottfried from ChatGPT, to the owner's own
-  ChatGPT account, and on both the option to use conversations for model training is turned off. Claude's answers are
+  only to the owner's own Anthropic account, when the owner uses Gottfried from ChatGPT to the owner's own ChatGPT
+  account, and when the owner turns on reading aloud, the text to be spoken to Speechify. On Anthropic and ChatGPT the
+  option to use conversations for model training is turned off; Speechify states that it does not train its models on
+  its API customers' data, although its terms do not say how long that text is kept. Claude's answers are
   kept in the local database; Gottfried's log of these requests records their purpose, cost and size, not their
   content.</p>
 
