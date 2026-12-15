@@ -16,7 +16,7 @@
 <body>
 <main>
   <h1>Privacy policy</h1>
-  <p>Updated 14 December 2026 (first published 9 December 2026). <a href="index.html">Gottfried home page</a></p>
+  <p>Updated 15 December 2026 (first published 9 December 2026). <a href="index.html">Gottfried home page</a></p>
 
   <h2>Who uses Gottfried</h2>
   <p>Gottfried is a personal dashboard and assistant used by one person, its developer, on their own
@@ -71,7 +71,9 @@
     to find email about a meeting from the 30 days before it (threads that share its title, or carry attachments from
     the people invited) when the owner opens the meeting, and to open one of their attachments when the owner clicks
     it; to search for and read earlier mail with the people in an email that needs the owner's action, on the same
-    subject and from the last two years, when Gottfried prepares the possible replies to it and recommends one; to read the dates, senders, recipients and subjects of the owner's mail with each person on the owner's People
+    subject and from the last two years, when Gottfried prepares the possible replies to it and recommends one; to read an
+    email that announces the acceptance or publication of one of the owner's papers, when the owner clicks Add to CV and
+    website on it, for the paper's details (see Publishing to the owner's website, below); to read the dates, senders, recipients and subjects of the owner's mail with each person on the owner's People
     pages, to show when the owner was last in touch with them (this stays on the owner's computer and is not sent to
     Claude); and to search and read the owner's mail when the owner asks Gottfried's assistant to. Gottfried never sends mail on
     its own, for its assistant or for ChatGPT, and never deletes or trashes mail other than a draft deleted or sent on
@@ -82,7 +84,7 @@
   <h2>Where the information is kept</h2>
   <p>Information read from Google is kept on the owner's computer: the sign-in token in the owner's user profile, and
   a cache of events (among them the events shared with each person on the owner's Social Life page), tasks, mail
-  summaries, prepared replies, and project descriptions and status notes (with a log of Gottfried's own
+  summaries, prepared replies, the details of papers the owner adds to their CV, and project descriptions and status notes (with a log of Gottfried's own
   actions, including a copy of each draft the owner changes or deletes, kept so that Undo can restore it) in a local
   database, the time each snoozed thread returns to the inbox in a file in the same local folder, and the people on each project's team in a settings file in the owner's user
   profile. Saved
@@ -118,6 +120,9 @@
     <li>preparing a briefing for a meeting when the owner opens it (the event's description and the people invited,
     email about the meeting from the 30 days before, and the project's summary, timeline, recent notes and earlier
     meeting minutes);</li>
+    <li>reading an email that announces the acceptance or publication of one of the owner's papers, when the owner
+    clicks Add to CV and website on it, to fill in the paper's details (its title, authors, journal, year and DOI) for
+    the owner to check and correct (the email thread);</li>
     <li>working on a task when the owner sends it to Claude, writing meeting minutes when the owner asks for them, and
     building a project timeline when the owner asks for one (project files, meeting transcripts and related items);</li>
     <li>carrying out the owner's requests to Gottfried's assistant, which can search and read the owner's mail and
@@ -134,6 +139,18 @@
   calendar events. Gottfried never sends email or answers invitations for ChatGPT. Only a ChatGPT account the owner has approved at their own
   computer can connect, and the owner can disconnect it at any time from Gottfried.</p>
 
+  <h2>Publishing to the owner's website</h2>
+  <p>The owner's curriculum vitae and personal website are kept in a public GitHub repository, from which the website
+  is published. When an email announces that one of the owner's papers has been accepted or published, the owner can
+  add the paper to both from Gottfried. Gottfried first shows the citation and every count on the CV and website that
+  would change, without changing anything. Only when the owner then clicks Publish does Gottfried add the paper's
+  citation as the owner checked it (its authors, title, journal or book, year, volume and pages, and DOI or link, with
+  the research area and equity categories the website uses to sort publications) and the counts that follow from it,
+  commit the change under the owner's name and push it to GitHub, where it becomes public on the website. Nothing else
+  from the email (its text, its sender or the other people in the thread) is published. Gottfried never publishes on
+  its own, for its assistant or for ChatGPT, and it cannot undo a publication; the owner can revert the change on
+  GitHub.</p>
+
   <h2>Reading aloud</h2>
   <p>Gottfried's walk-through goes through what is waiting on the owner one item at a time. When the owner turns on
   its Voice switch and chooses Speechify in Gottfried's voice settings, Gottfried speaks its questions and replies in
@@ -145,7 +162,9 @@
 
   <p>Google user data is not used to develop, improve or train generalised AI or machine-learning models. It is sent
   only to the owner's own Anthropic account, when the owner uses Gottfried from ChatGPT to the owner's own ChatGPT
-  account, and when the owner turns on reading aloud, the text to be spoken to Speechify. On Anthropic and ChatGPT the
+  account, and when the owner turns on reading aloud, the text to be spoken to Speechify; when the owner publishes one
+  of their papers, its citation as the owner checked it is made public on the owner's website through GitHub, as
+  described above. On Anthropic and ChatGPT the
   option to use conversations for model training is turned off; Speechify states that it does not train its models on
   its API customers' data, although its terms do not say how long that text is kept. Claude's answers are
   kept in the local database; Gottfried's log of these requests records their purpose, cost and size, not their
