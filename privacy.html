@@ -32,7 +32,7 @@
     Gottfried; and, for each person on the owner's Social Life page (the friends and family the owner has chosen to
     keep up with), to search the owner's calendar over the past two years and the next six months for events to which
     that person is invited or whose title or description names them, to show when the owner last met them and will
-    next meet them (this stays on the owner's computer and is not sent to Claude); and to search the owner's calendar,
+    next meet them (this stays on the owner's computer, and in the copy on the owner's phone described below, and is not sent to Claude); and to search the owner's calendar,
     over the past three years and the next two, when the owner asks Gottfried's assistant something that needs it (for
     example, when a friend last stayed with them), in which case the events found are sent to Claude, as described
     below.</li>
@@ -74,7 +74,7 @@
     subject and from the last two years, when Gottfried prepares the possible replies to it and recommends one; to read an
     email that announces the acceptance or publication of one of the owner's papers, when the owner clicks Add to CV and
     website on it, for the paper's details (see Publishing to the owner's website, below); to read the dates, senders, recipients and subjects of the owner's mail with each person on the owner's People
-    pages, to show when the owner was last in touch with them (this stays on the owner's computer and is not sent to
+    pages, to show when the owner was last in touch with them (this stays on the owner's computer, and in the copy on the owner's phone described below, and is not sent to
     Claude); to search and read the owner's mail when the owner asks Gottfried's assistant to; and to answer, label and
     archive email of the kinds the owner has turned on for automatic replies (see Automatic replies, below). Apart from
     those automatic replies, Gottfried never sends mail on its own; it never sends mail for its assistant or for
@@ -91,8 +91,8 @@
   database, the time each snoozed thread returns to the inbox in a file in the same local folder, and the people on each project's team in a settings file in the owner's user
   profile. Saved
   attachments go to the owner's own OneDrive folders. The dashboard listens only on a local address (127.0.0.1), so
-  other computers cannot open it, apart from the owner's own phone once the owner has set that up (see Use from the owner's
-  phone, below). When the owner turns on access from ChatGPT (below), a Cloudflare tunnel makes only
+  other computers cannot open it, apart from the owner's own phone once the owner has set that up; that phone can also hold a
+  copy of part of it (see Use from the owner's phone, below). When the owner turns on access from ChatGPT (below), a Cloudflare tunnel makes only
   Gottfried's tool endpoint reachable from the internet, never the dashboard itself, and it answers only a ChatGPT
   account that the owner has approved at their own computer. The developer operates no server that receives this
   information, and it is not sold, shared for advertising, or used for analytics.</p>
@@ -193,10 +193,22 @@
   directly, Tailscale's servers pass on the encrypted traffic, which they cannot read. The address works only on devices
   signed in to the owner's Tailscale account, and Gottfried does not open it to the internet. A phone on that network can
   open Gottfried only after the owner has allowed it at the computer, beside a code that shows on both screens, and the
-  owner can remove it there at any time. The app stores no mail, events, to-dos or files on the phone; it stores a key that
+  owner can remove it there at any time. The app stores a key that
   identifies the phone, a few display settings, and the names of conversations left open and of items in an unfinished
   walk-through, which can include the subject of an email or the title of a to-do. A file the owner opens is sent to the
   phone, and a copy stays there only if the owner saves it or opens it in another app.</p>
+  <p>So that the owner can use Gottfried while their computer is off or out of reach, the app also keeps a copy of part of
+  the dashboard in its own storage on the phone. The copy holds what is waiting on the owner, with the text of those
+  emails and chats, the owner's to-dos, their calendar for the next two weeks with the details of each event, the pages of their projects
+  and the people they keep in Gottfried, with their contact details, the owner's notes and when the owner was last in touch with them. It leaves out files, budgets and the owner's Social
+  Life page. The copy goes only from the owner's computer to the owner's phone, over the connection described above, and it is
+  protected on the phone by the phone's own lock and encryption. The app erases it when it is opened more than seven days after the last
+  update, or when it next reaches the computer after the owner has removed the phone, and the owner can erase it or turn
+  it off on the phone at any time. A phone that has been removed but stays offline keeps the copy until the app is opened after those
+  seven days.</p>
+  <p>While the computer is away, the owner can mark items done, snooze them, add to-dos and write drafts of replies to email. These wait
+  on the phone and are carried out once, by the owner's computer, when it is back; a draft is then saved in Gmail
+  for the owner to send. Nothing is sent while the computer is away or when it returns.</p>
 
   <h2>Publishing to the owner's website</h2>
   <p>The owner's curriculum vitae and personal website are kept in a public GitHub repository, from which the website
