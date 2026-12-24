@@ -91,7 +91,8 @@
   database, the time each snoozed thread returns to the inbox in a file in the same local folder, and the people on each project's team in a settings file in the owner's user
   profile. Saved
   attachments go to the owner's own OneDrive folders. The dashboard listens only on a local address (127.0.0.1), so
-  other computers cannot open it. When the owner turns on access from ChatGPT (below), a Cloudflare tunnel makes only
+  other computers cannot open it, apart from the owner's own phone once the owner has set that up (see Use from the owner's
+  phone, below). When the owner turns on access from ChatGPT (below), a Cloudflare tunnel makes only
   Gottfried's tool endpoint reachable from the internet, never the dashboard itself, and it answers only a ChatGPT
   account that the owner has approved at their own computer. The developer operates no server that receives this
   information, and it is not sold, shared for advertising, or used for analytics.</p>
@@ -182,6 +183,20 @@
   to-dos in Gottfried; with the owner's confirmation in ChatGPT, it can also mark items done, save Gmail drafts and add
   calendar events. Gottfried never sends email or answers invitations for ChatGPT. Only a ChatGPT account the owner has approved at their own
   computer can connect, and the owner can disconnect it at any time from Gottfried.</p>
+
+  <h2>Use from the owner's phone</h2>
+  <p>The owner can open Gottfried on their own phone, as an app on its home screen, once they have turned this on at their
+  computer. The phone then shows the dashboard itself, with the information from Google described above, and the owner can
+  do there what they do at the computer, such as replying to email or changing an event, under the same rules and with
+  the same clicks. The phone reaches the computer through Tailscale, a service that joins the owner's own devices in a
+  private, encrypted network. The connection is encrypted from the phone to the computer; when the two cannot connect
+  directly, Tailscale's servers pass on the encrypted traffic, which they cannot read. The address works only on devices
+  signed in to the owner's Tailscale account, and Gottfried does not open it to the internet. A phone on that network can
+  open Gottfried only after the owner has allowed it at the computer, beside a code that shows on both screens, and the
+  owner can remove it there at any time. The app stores no mail, events, to-dos or files on the phone; it stores a key that
+  identifies the phone, a few display settings, and the names of conversations left open and of items in an unfinished
+  walk-through, which can include the subject of an email or the title of a to-do. A file the owner opens is sent to the
+  phone, and a copy stays there only if the owner saves it or opens it in another app.</p>
 
   <h2>Publishing to the owner's website</h2>
   <p>The owner's curriculum vitae and personal website are kept in a public GitHub repository, from which the website
